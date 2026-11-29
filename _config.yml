@@ -23,7 +23,7 @@ repository               : "academicpages/academicpages.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "DSC00807_Original.jpeg"
   name             : "Oskar Lewns"
   pronouns         : "he/him"  
   bio              : "PhD student in Economics at Royal Holloway, University of London"
