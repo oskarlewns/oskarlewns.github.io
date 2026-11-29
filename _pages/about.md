@@ -17,4 +17,4 @@ My research is in applied microeconomics in topics relating to household finance
 
 ## Contact
 
-Email: [oskar.lewns@rhul.ac.uk]  
+Email: oskar.lewns@rhul.ac.uk  
