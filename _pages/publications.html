@@ -1,36 +1,25 @@
 ---
 layout: archive
-title: "Publications"
-permalink: /publications/
+title: "Research"
+permalink: /research/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+## Work in progress
 
-{% include base_path %}
+**Energy demand shocks, energy efficient housing and mortgage arrears** (with Melanie Lührmann, Juan Pablo Rud, Caspar Siegert, Utkarsh Somaiya, Gregory Veramendi)
+Abtract: Unexpected increases in energy bills heighten the risk that households miss
+mortgage repayments. We estimate the effect of cold weather shocks, which
+raise heating demand, on mortgage arrears in England and Wales. We link
+about 9.4 million mortgages to property energy efficiency ratings and local
+weather. A weather shock raises arrears by 24 basis points, against a baseline
+rate of 78 basis points. The shock response varies considerably by the energy
+efficiency of the property. Inefficient properties experience a 31 basis point
+increase in mortgage arrears, about double that for efficient properties (+16
+basis points). These effects are concentrated in houses rather than flats, and are
+larger for lower income borrowers and those living in larger houses. Mortgages
+on inefficient properties may therefore be more exposed to both - increased
+energy demand volatility from climate change and energy price increases. We
+extrapolate our results to the 2022/23 price increase to illustrate this exposure.
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+**Untitled paper on labour market discrimination**
