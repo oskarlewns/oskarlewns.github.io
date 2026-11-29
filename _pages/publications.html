@@ -5,6 +5,8 @@ permalink: /research/
 author_profile: true
 ---
 
+{% capture research_text %}
+
 ## Work in progress
 
 **Energy demand shocks, energy efficient housing and mortgage arrears** (with Melanie Lührmann, Juan Pablo Rud, Caspar Siegert, Utkarsh Somaiya, Gregory Veramendi)
@@ -23,3 +25,6 @@ energy demand volatility from climate change and energy price increases. We
 extrapolate our results to the 2022/23 price increase to illustrate this exposure.
 
 **Untitled paper on labour market discrimination**
+
+{% endcapture %}
+{{ research_text | markdownify }}
