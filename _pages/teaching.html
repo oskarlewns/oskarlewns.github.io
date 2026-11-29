@@ -5,8 +5,18 @@ permalink: /teaching/
 author_profile: true
 ---
 
-{% include base_path %}
+{% capture teaching_text %}
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+## Teaching assistant
+
+**Macroeconomics** (Dr Nicolas Roys), Royal Holloway, University of London
+2nd year undergraduate, Autumn term 2026/27
+
+**Industrial Organisation 2** (Dr Will Matcham), Royal Holloway, University of London 
+3rd year undergraduate, Spring term 2025/26
+
+**International Macroeconomics** (Prof Manolis Galenianos), Royal Holloway, University of London 
+3rd year undergraduate, Autumn term 2025/26
+
+{% endcapture %}
+{{ teaching_text | markdownify }}
