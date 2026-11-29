@@ -7,9 +7,9 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "en-US"
+locale                   : "en-GB"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Oskar Lewns / Site Title"
+title                    : "Oskar Lewns | PhD Economics"
 title_separator          : "-"
 name                     : &name "Oskar Lewns"
 description              : &description "Oskar Lewns's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
